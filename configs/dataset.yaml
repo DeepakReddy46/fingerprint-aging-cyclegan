@@ -1,14 +1,24 @@
 # Dataset configuration
 #
-# Paths are relative to the repository root unless absolute paths are used.
+# Paths are relative to the current working directory unless absolute.
 
 data:
   root_dir: data/processed
   young_dir: data/processed/young
   aged_dir: data/processed/aged
+  raw_young_dir: data/raw/young
+  raw_aged_dir: data/raw/aged
   image_size: 256
   channels: 1
   num_workers: 4
   train_ratio: 0.85
   val_ratio: 0.10
-  # test_ratio implied as remainder
+  seed: 42
+  augment_train: false
+  extensions:
+    - ".png"
+    - ".jpg"
+    - ".jpeg"
+    - ".bmp"
+    - ".tif"
+    - ".tiff"

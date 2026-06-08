@@ -23,6 +23,9 @@ classifiers = [
 ]
 dependencies = [
   "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+  "scikit-image>=0.22",
+  "matplotlib>=3.8",
   "pyyaml>=6.0",
   "torch>=2.1",
   "torchvision>=0.16",
@@ -37,7 +40,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/fingerprint-aging-cyclegan"
+Homepage = "https://github.com/DeepakReddy46/fingerprint-aging-cyclegan"
 
 [tool.setuptools.packages.find]
 where = ["src"]

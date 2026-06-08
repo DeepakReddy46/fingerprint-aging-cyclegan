@@ -11,4 +11,4 @@ experiments/<name>/
 └── checkpoints/     # excluded by root `.gitignore`
 ```
 
-Example run names: `cyclegan_baseline`, `cyclegan_identity_loss`, `stylegan2_exploration`.
+Example run names: `cyclegan_baseline`, `cyclegan_identity_loss`.

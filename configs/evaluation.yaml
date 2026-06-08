@@ -2,6 +2,7 @@
 
 evaluation:
   ssim:
+    # Values <= 1 are treated as normalized range and mapped to 255 for uint8 file evaluation.
     data_range: 1.0
   sift:
     max_features: 500

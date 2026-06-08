@@ -12,6 +12,7 @@ data:
   image_size: 256
   channels: 1
   num_workers: 4
+  augment_train: false
 
 training:
   epochs: 100
@@ -28,6 +29,8 @@ model:
   generator: unet
   discriminator: patchgan
   normalization: instance_norm
+  ngf: 64
+  ndf: 64
 
 logging:
   output_dir: experiments/cyclegan_baseline

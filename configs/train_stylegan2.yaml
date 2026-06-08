@@ -1,9 +1,0 @@
-# Optional StyleGAN2 training
-
-project:
-  name: fingerprint-aging-cyclegan-stylegan2
-  seed: 42
-  device: cuda
-
-notes: >
-  Optional StyleGAN2 experiment configuration.
