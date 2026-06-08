@@ -1,0 +1,11 @@
+# Runtime (aligned with pyproject.toml)
+numpy>=1.24
+pyyaml>=6.0
+torch>=2.1
+torchvision>=0.16
+pillow>=10.0
+tqdm>=4.66
+
+# Development
+pytest>=7.4
+ruff>=0.4

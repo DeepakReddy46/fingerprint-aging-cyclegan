@@ -1,0 +1,35 @@
+# CycleGAN training defaults
+
+project:
+  name: fingerprint-aging-cyclegan
+  seed: 42
+  device: cuda
+
+data:
+  root_dir: data/processed
+  young_dir: data/processed/young
+  aged_dir: data/processed/aged
+  image_size: 256
+  channels: 1
+  num_workers: 4
+
+training:
+  epochs: 100
+  batch_size: 4
+  learning_rate: 0.0002
+  beta1: 0.5
+  beta2: 0.999
+  lambda_cycle: 10.0
+  lambda_identity: 5.0
+  checkpoint_interval: 10
+  sample_interval: 5
+
+model:
+  generator: unet
+  discriminator: patchgan
+  normalization: instance_norm
+
+logging:
+  output_dir: experiments/cyclegan_baseline
+  save_samples: true
+  save_checkpoints: true

@@ -1,0 +1,14 @@
+# Dataset configuration
+#
+# Paths are relative to the repository root unless absolute paths are used.
+
+data:
+  root_dir: data/processed
+  young_dir: data/processed/young
+  aged_dir: data/processed/aged
+  image_size: 256
+  channels: 1
+  num_workers: 4
+  train_ratio: 0.85
+  val_ratio: 0.10
+  # test_ratio implied as remainder
